@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalogue produits | Gadgets publicitaires personnalisés - NANAH IVOIRE GADGETS</title>
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<meta name="description" content="NANAH IVOIRE GADGETS accompagne les entreprises en Côte d'Ivoire avec des objets publicitaires personnalisés : textiles, mugs, sacs, stylos, cadeaux d'entreprise et solutions de communication par l'objet.">
+</head>
+
+<body>
+
+<div class="scroll-progress"></div>
+
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar">
+
+    <!-- ==================== LOGO ==================== -->
+    <a href="index.html" class="logo">
+        <img 
+            src="assets/logo/logo.png" 
+            alt="Logo NANAH IVOIRE GADGETS"
+        >
+
+        <span class="logo-text">
+            NANAH IVOIRE<br>GADGETS
+        </span>
+    </a>
+
+
+    <!-- ==================== MENU PRINCIPAL ==================== -->
+    <ul class="nav-menu">
+
+        <li>
+            <a href="index.html">
+                Accueil
+            </a>
+        </li>
+
+        <li>
+            <a href="catalogue.html" class="active" >
+                Catalogue
+            </a>
+        </li>
+
+        <li>
+            <a href="about.html">
+                À propos
+            </a>
+        </li>
+
+        <li>
+            <a href="personnalisations.html">
+                Personnalisations
+            </a>
+        </li>
+
+        <li>
+            <a href="realisations.html">
+                Réalisations
+            </a>
+        </li>
+
+        <li>
+            <a href="faq.html">
+                FAQ
+            </a>
+        </li>
+
+        <li>
+            <a href="favoris.html">
+                Favoris
+            </a>
+        </li>
+
+        <li>
+            <a href="devis.html">
+                Devis
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                Contact
+            </a>
+        </li>
+
+    </ul>
+
+
+    <!-- ==================== ACTIONS ==================== -->
+    <div class="nav-actions">
+
+        <!-- PANIER -->
+        <a 
+            href="devis.html" 
+            class="cart-icon"
+            aria-label="Mon devis"
+        >
+            <i class="fas fa-shopping-cart"></i>
+
+            <span class="cart-count">
+                0
+            </span>
+        </a>
+
+
+        <!-- FAVORIS -->
+        <a 
+            href="favoris.html" 
+            class="favorite-icon"
+            aria-label="Mes favoris"
+        >
+            <i class="fas fa-heart"></i>
+
+            <span class="favorite-count">
+                0
+            </span>
+        </a>
+
+
+         <!-- CONTACT -->
+        <a 
+        href="contact.html" 
+        class="profile-icon"
+        aria-label="Nous contacter"
+         >
+        <i class="fas fa-phone"></i>
+        </a>  
+
+
+    </div>
+
+
+    <!-- ==================== MENU HAMBURGER ==================== -->
+    <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</nav>
+
+<!-- ==================== HERO CATALOGUE ==================== -->
+
+<section class="catalogue-hero">
+
+    <div class="catalogue-hero-content">
+
+        <h1>Catalogue Produits</h1>
+
+        <p>
+            Objets publicitaires personnalisés pour entreprises et événements
+        </p>
+
+    </div>
+
+</section>
+
+<section class="catalogue-intro">
+
+    <div class="container">
+
+        <h2>Des solutions publicitaires adaptées à votre entreprise</h2>
+
+    </div>
+
+</section>
+
+<div class="catalogue-info">
+
+    <i class="fas fa-circle-info"></i>
+
+    <p>
+        Tous nos produits sont personnalisables selon vos besoins.
+        Sélectionnez les articles qui vous intéressent puis cliquez sur
+        <strong>Ajouter au devis</strong>. Vous pourrez ensuite envoyer votre
+        demande en quelques clics.
+    </p>
+
+</div>
+
+<section class="catalogue-shop">
+
+    <div class="container">
+
+        <div class="shop-bar">
+
+            <div class="search">
+                <i class="fas fa-search"></i>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Rechercher un produit..."
+                >
+            </div>
+
+            <div class="chips" id="chipFilters">
+
+                <button class="chip active" data-cat="all">Tous</button>
+                <button class="chip" data-cat="Plastique">Plastique</button>
+                <button class="chip" data-cat="Verre">Verre</button>
+                <button class="chip" data-cat="Sacs">Sacs</button>
+                <button class="chip" data-cat="Sacs cabas">Sacs cabas</button>
+                <button class="chip" data-cat="Porcelaine">Porcelaine</button>
+                <button class="chip" data-cat="Textiles">Textiles</button>
+                <button class="chip" data-cat="Thermos">Thermos</button>
+                <button class="chip" data-cat="Mugs">Mugs</button>
+                <button class="chip" data-cat="Sport">Sport</button>
+                <button class="chip" data-cat="Stylos">Stylos</button>
+                <button class="chip" data-cat="Coffrets">Coffrets</button>
+                <button class="chip" data-cat="Divers">Divers</button>
+
+            </div>
+
+        </div>
+
+
+<div class="catalogue-result">
+
+    <span id="productCount"></span>
+
+</div>
+
+<!-- PRODUCTS -->
+<div id="productsContainer" class="products-grid"></div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- =========================
+     CTA CATALOGUE
+     ========================= -->
+
+<section class="catalogue-cta">
+
+    <div class="catalogue-cta-container">
+
+        <div class="catalogue-cta-content">
+
+            <span class="catalogue-cta-label">
+                Besoin d'aide ?
+            </span>
+
+            <h2>
+                Vous n'avez pas trouvé le produit recherché ?
+            </h2>
+
+            <p>
+                Notre catalogue évolue régulièrement. Nous pouvons également
+                vous proposer d'autres objets publicitaires personnalisés
+                adaptés à vos besoins. Contactez-nous pour recevoir une
+                offre sur mesure.
+            </p>
+
+            <div class="catalogue-cta-buttons">
+
+                <a
+                    href="devis.html"
+                    class="catalogue-cta-primary"
+                    aria-label="Demander un devis"
+                >
+                    <i class="fas fa-file-invoice"></i>
+                    <span>Demander un devis</span>
+                </a>
+
+
+                <a
+                    href="contact.html"
+                    class="catalogue-cta-secondary"
+                >
+                    <i class="fas fa-phone"></i>
+                    <span>Nous contacter</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- =========================
+     FOOTER — NANAH IVOIRE GADGETS
+     ========================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- =========================
+             COLONNE 1 — ENTREPRISE
+             ========================= -->
+
+        <div class="footer-column footer-company">
+
+            <a href="index.html" class="footer-brand">
+                <img
+                    src="assets/logo/logo.png"
+                    alt="NANAH IVOIRE GADGETS"
+                    class="footer-logo"
+                >
+            </a>
+
+            <p class="footer-description">
+                Depuis plus de 20 ans, NANAH IVOIRE GADGETS accompagne
+                les entreprises, institutions et organisations avec
+                des objets publicitaires personnalisés de qualité.
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             COLONNE 2 — NAVIGATION
+             ========================= -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">
+                Navigation
+            </h3>
+
+            <ul class="footer-links">
+
+                <li>
+                    <a href="index.html">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="about.html">À propos</a>
+                </li>
+
+                <li>
+                    <a href="catalogue.html">Catalogue</a>
+                </li>
+
+                <li>
+                    <a href="personnalisations.html">
+                        Personnalisations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="realisations.html">
+                        Réalisations
+                    </a>
+                </li>
+
+                <li>
+                    <a href="faq.html">
+                        FAQ
+                    </a>
+                </li>
+
+                <li>
+                    <a href="favoris.html">Favoris</a>
+                </li>
+
+                <li>
+                    <a href="devis.html">Devis</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =========================
+             COLONNE 3 — SERVICES
+             ========================= -->
+
+        <div class="footer-column">
+
+            <h3 class="footer-title">
+                Nos services
+            </h3>
+
+            <ul class="footer-links footer-services">
+
+                <li>
+                    Objets publicitaires
+                </li>
+
+                <li>
+                    Cadeaux d'entreprise
+                </li>
+
+                <li>
+                    Personnalisation
+                </li>
+
+                <li>
+                    Impression
+                </li>
+
+                <li>
+                    Sérigraphie
+                </li>
+
+                <li>
+                    Gravure laser
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =========================
+             COLONNE 4 — CONTACT
+             ========================= -->
+
+        <div class="footer-column footer-contact">
+
+            <h3 class="footer-title">
+                Contact
+            </h3>
+
+            <div class="footer-contact-list">
+
+                <p>
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Abidjan, Côte d'Ivoire</span>
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <span>+225 07 08 41 98 98</span>
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <span>+225 01 01 03 91 65</span>
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <span>nanah_ivoire@yahoo.fr</span>
+                </p>
+
+                <p>
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp disponible</span>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             COLONNE 5 — RÉSEAUX
+             ========================= -->
+
+        <div class="footer-column footer-social-column">
+
+            <h3 class="footer-title">
+                Suivez-nous
+            </h3>
+
+            <p class="footer-social-text">
+                Retrouvez-nous sur nos réseaux sociaux.
+            </p>
+
+            <div class="footer-social">
+
+                <a
+                    href="https://www.facebook.com/profile.php?id=100088053814247#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/nanah-ivoire-gadgets-6332a3353/"
+                    aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a
+                    href="https://www.tiktok.com/@bienvenuecheznanaivoire1"
+                    aria-label="TikTok"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+                <a
+                    href="https://wa.me/2250720733486"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SÉPARATION
+         ========================= -->
+
+    <div class="footer-divider"></div>
+
+
+    <!-- =========================
+         BAS DU FOOTER
+         ========================= -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 NANAH IVOIRE GADGETS — Tous droits réservés.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/products.js"></script>
+<script src="js/devis.js"></script>
+<script src="js/favoris.js"></script>
+<script src="js/catalogue.js"></script>
+<script src="js/script.js"></script>
+
+<!-- WHATSAPP -->
+<a
+    href="https://wa.me/2250720733486"
+    class="whatsapp-float"
+    target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<button
+    class="back-to-top"
+    aria-label="Retour en haut">
+    ↑
+</button>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration: 800,
+    once: true,
+    offset: 80
+});
+</script>
+
+
+
+
+</body>
+</html>
